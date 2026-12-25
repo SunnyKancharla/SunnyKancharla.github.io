@@ -1,2 +1,2 @@
-# MadeBySunny.github.io
+# SunnyKancharla.github.io
 Official developer website of Sunny Kancharla.
